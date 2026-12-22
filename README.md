@@ -8,6 +8,7 @@ My LeetCode solutions and DSA practice
 | ------- |
 | [0001-two-sum](https://github.com/madhav-mg15/leetcode/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/madhav-mg15/leetcode/tree/master/0031-next-permutation) |
+| [0051-n-queens](https://github.com/madhav-mg15/leetcode/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/madhav-mg15/leetcode/tree/master/0063-unique-paths-ii) |
 | [0239-sliding-window-maximum](https://github.com/madhav-mg15/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/madhav-mg15/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -290,6 +291,7 @@ My LeetCode solutions and DSA practice
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/madhav-mg15/leetcode/tree/master/0051-n-queens) |
 | [0301-remove-invalid-parentheses](https://github.com/madhav-mg15/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/madhav-mg15/leetcode/tree/master/0967-numbers-with-same-consecutive-differences) |
 ## Recursion
@@ -502,4 +504,8 @@ My LeetCode solutions and DSA practice
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/madhav-mg15/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/madhav-mg15/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
