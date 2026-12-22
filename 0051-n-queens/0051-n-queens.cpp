@@ -12,7 +12,7 @@ public:
                 sameRow[row] = 1;
                 lowerDia[row+col] = 1;
                 upperDia[n-1 + col-row] = 1;
-                solve(col+1 ,upperDia, lowerDia, sameRow, board, n);
+                solve(col+1, upperDia, lowerDia, sameRow, board, n);
                 board[row][col] = '.';
                 sameRow[row] = 0;
                 lowerDia[row+col] = 0;
