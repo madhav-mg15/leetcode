@@ -16,6 +16,7 @@ My LeetCode solutions and DSA practice
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/madhav-mg15/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0480-sliding-window-median](https://github.com/madhav-mg15/leetcode/tree/master/0480-sliding-window-median) |
 | [0493-reverse-pairs](https://github.com/madhav-mg15/leetcode/tree/master/0493-reverse-pairs) |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 | [1020-number-of-enclaves](https://github.com/madhav-mg15/leetcode/tree/master/1020-number-of-enclaves) |
 | [1034-coloring-a-border](https://github.com/madhav-mg15/leetcode/tree/master/1034-coloring-a-border) |
 | [1036-escape-a-large-maze](https://github.com/madhav-mg15/leetcode/tree/master/1036-escape-a-large-maze) |
@@ -76,6 +77,7 @@ My LeetCode solutions and DSA practice
 | ------- |
 | [0001-two-sum](https://github.com/madhav-mg15/leetcode/tree/master/0001-two-sum) |
 | [0480-sliding-window-median](https://github.com/madhav-mg15/leetcode/tree/master/0480-sliding-window-median) |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/madhav-mg15/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1036-escape-a-large-maze](https://github.com/madhav-mg15/leetcode/tree/master/1036-escape-a-large-maze) |
 | [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/madhav-mg15/leetcode/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
@@ -97,6 +99,7 @@ My LeetCode solutions and DSA practice
 | [0375-guess-number-higher-or-lower-ii](https://github.com/madhav-mg15/leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhav-mg15/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/madhav-mg15/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madhav-mg15/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/madhav-mg15/leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madhav-mg15/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -129,6 +132,7 @@ My LeetCode solutions and DSA practice
 | [0115-distinct-subsequences](https://github.com/madhav-mg15/leetcode/tree/master/0115-distinct-subsequences) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/madhav-mg15/leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0678-valid-parenthesis-string](https://github.com/madhav-mg15/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 | [1162-as-far-from-land-as-possible](https://github.com/madhav-mg15/leetcode/tree/master/1162-as-far-from-land-as-possible) |
 | [1463-cherry-pickup-ii](https://github.com/madhav-mg15/leetcode/tree/master/1463-cherry-pickup-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madhav-mg15/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -320,6 +324,7 @@ My LeetCode solutions and DSA practice
 ## Bit Manipulation
 |  |
 | ------- |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 | [1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix](https://github.com/madhav-mg15/leetcode/tree/master/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/madhav-mg15/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/madhav-mg15/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -508,4 +513,12 @@ My LeetCode solutions and DSA practice
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/madhav-mg15/leetcode/tree/master/0051-n-queens) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
+## Bitmask
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
 <!---LeetCode Topics End-->
