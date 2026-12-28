@@ -11,6 +11,7 @@ My LeetCode solutions and DSA practice
 | [0051-n-queens](https://github.com/madhav-mg15/leetcode/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/madhav-mg15/leetcode/tree/master/0063-unique-paths-ii) |
 | [0239-sliding-window-maximum](https://github.com/madhav-mg15/leetcode/tree/master/0239-sliding-window-maximum) |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/madhav-mg15/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhav-mg15/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/madhav-mg15/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -418,12 +419,14 @@ My LeetCode solutions and DSA practice
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/madhav-mg15/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/madhav-mg15/leetcode/tree/master/0493-reverse-pairs) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/madhav-mg15/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/madhav-mg15/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/madhav-mg15/leetcode/tree/master/0493-reverse-pairs) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/madhav-mg15/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -431,6 +434,7 @@ My LeetCode solutions and DSA practice
 ## Divide and Conquer
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/madhav-mg15/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/madhav-mg15/leetcode/tree/master/0493-reverse-pairs) |
 ## Merge Sort
@@ -482,6 +486,7 @@ My LeetCode solutions and DSA practice
 ## Design
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madhav-mg15/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -523,4 +528,8 @@ My LeetCode solutions and DSA practice
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/madhav-mg15/leetcode/tree/master/0805-split-array-with-same-average) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/madhav-mg15/leetcode/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
